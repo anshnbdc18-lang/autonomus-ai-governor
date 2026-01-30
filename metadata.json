@@ -1,0 +1,5 @@
+
+{
+  "name": "Autonomous AI Governor",
+  "description": "A digital twin governance system for smart campuses that simulates administrative decisions, evaluates impacts using Monte Carlo simulations, and provides autonomous governance verdicts (Approve/Modify/Reject) with full explainability."
+}
